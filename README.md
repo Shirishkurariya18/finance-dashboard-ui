@@ -1,4 +1,4 @@
-# Finesse — Finance Dashboard
+# Finance Dashboard
 
 A clean, responsive, and interactive personal finance dashboard built with React, Tailwind CSS, and Recharts. Manage transactions, visualize spending trends, and get data-driven insights — all with a role-based UI and zero backend.
 
@@ -95,7 +95,7 @@ src/
 ### Steps
 
 ```bash
-# 1. Unzip / enter the project folder
+# enter the project folder
 cd finance-dashboard
 
 # 2. Install dependencies
